@@ -1,0 +1,27 @@
+# Analysis Notes – Customer Profitability & Retention
+
+## Key Questions
+- Which customers generate the most profit?
+- Which customer segments are at highest churn risk?
+- Where should retention efforts be focused?
+
+## Metrics Used
+- Profit = Revenue – Cost
+- Profit Margin = Profit / Revenue
+- Engagement Status based on recency of purchase
+- Risk Flag combining profitability and engagement
+
+## Key Observations
+- A small proportion of customers contribute a disproportionate share of total profit
+- Inactive customers with low margins present the highest churn risk
+- At-risk customers represent an opportunity for targeted retention
+
+## Business Assumptions
+- Costs are assumed to scale proportionally with revenue
+- Engagement is approximated using last purchase recency
+- Churn indicator is historical and used for validation
+
+## Recommendations
+- Prioritise retention campaigns for high-profit at-risk customers
+- Review pricing or service costs for consistently low-margin segments
+- Monitor engagement metrics proactively to reduce churn
